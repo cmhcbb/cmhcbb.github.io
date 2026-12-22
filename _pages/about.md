@@ -79,13 +79,15 @@ Publications
 ======
 <!-- [→ Full list](/projects/) -->
 \* denote equal contribution
-* **Scalable Token-Level Hallucination Detection in Large Language Models**, Rui Min, Tianyu Pang, Chao Du, Minhao Cheng, Yi R. Fung. *To appear in Neural Information Processing Systems (NeurIPS), 2026.*
+* **Route Before Retrieve: Activating Latent Routing Abilities of LLMs for RAG vs. Long-Context Selection*, Yiwen Chen, Kuan Li, Fuzhen Zhuang, Deqing Wang, Zhao Zhang, Liwen Zhang, Yong Jiang, Shuai Wang, Minhao Cheng. *To appear in International Conference on Web Search and Data Mining (WSDM), 2027.*
 
-* **POME: Post Optimization Model Edit via Muon-Style Projection**, Yong Liu, Di Fu, Yang Luo, Zirui Zhu, Minhao Cheng, Cho-Jui Hsieh, Yang You. *To appear in Neural Information Processing Systems (NeurIPS), 2026.*
+* **Scalable Token-Level Hallucination Detection in Large Language Models**, Rui Min, Tianyu Pang, Chao Du, Minhao Cheng, Yi R. Fung. *In Neural Information Processing Systems (NeurIPS), 2026.*
 
-* **PISanitizer: Preventing Prompt Injection to Long-Context LLMs via Prompt Sanitization**, Runpeng Geng, Yanting Wang, Chenlong Yin, Minhao Cheng, Ying Chen, Jinyuan Jia. *To appear in Conference on Empirical Methods in Natural Language Processing (EMNLP), 2026.*
+* **POME: Post Optimization Model Edit via Muon-Style Projection**, Yong Liu, Di Fu, Yang Luo, Zirui Zhu, Minhao Cheng, Cho-Jui Hsieh, Yang You. *In Neural Information Processing Systems (NeurIPS), 2026.*
 
-* **CARV: A Diagnostic Benchmark for Compositional Analogical Reasoning in Multimodal LLMs**, Yongkang Du, Xiaohan Zou, Minhao Cheng, Lu Lin. *To appear in Conference on Language Modeling (COLM), 2026.*
+* **PISanitizer: Preventing Prompt Injection to Long-Context LLMs via Prompt Sanitization**, Runpeng Geng, Yanting Wang, Chenlong Yin, Minhao Cheng, Ying Chen, Jinyuan Jia. *In Conference on Empirical Methods in Natural Language Processing (EMNLP), 2026.*
+
+* **CARV: A Diagnostic Benchmark for Compositional Analogical Reasoning in Multimodal LLMs**, Yongkang Du, Xiaohan Zou, Minhao Cheng, Lu Lin. *In Conference on Language Modeling (COLM), 2026.*
 
 * **Optimizing Token Choice for Code Watermarking: An RL Approach**, Zhimeng Guo, Huaisheng Zhu, Siyuan Xu, Hangfan Zhang, Teng Xiao, Minhao Cheng. *In International Conference on Machine Learning (ICML), 2026.*
 

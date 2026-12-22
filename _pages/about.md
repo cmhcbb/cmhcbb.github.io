@@ -79,7 +79,7 @@ Publications
 ======
 <!-- [→ Full list](/projects/) -->
 \* denote equal contribution
-* **Route Before Retrieve: Activating Latent Routing Abilities of LLMs for RAG vs. Long-Context Selection*, Yiwen Chen, Kuan Li, Fuzhen Zhuang, Deqing Wang, Zhao Zhang, Liwen Zhang, Yong Jiang, Shuai Wang, Minhao Cheng. *To appear in International Conference on Web Search and Data Mining (WSDM), 2027.*
+* **Route Before Retrieve: Activating Latent Routing Abilities of LLMs for RAG vs. Long-Context Selection**, Yiwen Chen, Kuan Li, Fuzhen Zhuang, Deqing Wang, Zhao Zhang, Liwen Zhang, Yong Jiang, Shuai Wang, Minhao Cheng. *To appear in International Conference on Web Search and Data Mining (WSDM), 2027.*
 
 * **Scalable Token-Level Hallucination Detection in Large Language Models**, Rui Min, Tianyu Pang, Chao Du, Minhao Cheng, Yi R. Fung. *In Neural Information Processing Systems (NeurIPS), 2026.*
 
